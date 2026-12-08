@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090909">
+<title>Haseeb Graphic & Editing Studio</title>
+<style>
+:root{--bg:#090909;--panel:#141414;--gold:#d6ad55;--gold2:#f4d88b;--muted:#aaa;--line:rgba(214,173,85,.25)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:#f7f4ed;font-family:Arial,Helvetica,sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:rgba(9,9,9,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.04em}.mark{width:42px;height:42px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-family:Georgia,serif;font-size:25px}.brand small{display:block;color:var(--muted);font-weight:400;letter-spacing:0;font-size:11px}.links{display:flex;gap:25px;color:#ddd;font-size:14px}.links a:hover,.gold{color:var(--gold)}.btn{display:inline-block;padding:12px 19px;border-radius:6px;background:linear-gradient(135deg,var(--gold2),#b8872e);color:#111;font-weight:700;border:0}.btn.outline{background:transparent;border:1px solid var(--gold);color:var(--gold)}.hero{padding:85px 0 65px;display:grid;grid-template-columns:1.1fr .9fr;gap:35px;align-items:center}.eyebrow{font-size:12px;letter-spacing:.25em;color:var(--gold);text-transform:uppercase}.hero h1{font-size:clamp(42px,6vw,76px);line-height:1.02;margin:17px 0}.hero h1 span{color:var(--gold)}.hero p{color:#c3c0b8;max-width:560px}.hero-art{min-height:330px;border:1px solid var(--line);border-radius:18px;background:radial-gradient(circle at 65% 35%,rgba(214,173,85,.25),transparent 35%),linear-gradient(145deg,#242018,#0e0e0e 60%);display:grid;place-items:center;position:relative;overflow:hidden}.hero-art:before{content:"H";font-family:Georgia,serif;font-size:230px;color:rgba(214,173,85,.14);position:absolute}.camera{font-size:90px;filter:drop-shadow(0 10px 20px #000);z-index:1}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}
+section{padding:65px 0}.section-head{text-align:center;margin-bottom:32px}.section-head h2{font-size:clamp(28px,4vw,42px);margin:8px 0}.section-head p{color:var(--muted);margin:0}.services,.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}.service,.project,.about-card{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden}.service-visual{height:190px;display:grid;place-items:center;background:linear-gradient(135deg,#292216,#101010);font-size:65px;color:var(--gold)}.service-body,.project-body{padding:22px}.service h3,.project h3{margin:0 0 8px}.service p,.project p{color:var(--muted);margin:0 0 15px}.project-visual{height:210px;background:linear-gradient(135deg,#342a17,#121212);display:grid;place-items:center;color:var(--gold);font-size:54px}.project-tag{font-size:11px;letter-spacing:.12em;color:var(--gold);text-transform:uppercase}.empty-note{grid-column:1/-1;text-align:center;color:var(--muted);padding:28px;border:1px dashed var(--line);border-radius:12px}.about-card{padding:30px;text-align:center;max-width:760px;margin:auto}.contact{background:linear-gradient(135deg,#1c170d,#0e0e0e);border-top:1px solid var(--line);border-bottom:1px solid var(--line);text-align:center}.contact p{color:var(--muted)}footer{padding:28px 0;color:var(--muted);font-size:13px;text-align:center}.goldline{width:60px;height:2px;background:var(--gold);margin:14px auto}
+@media(max-width:760px){.links{display:none}.hero{grid-template-columns:1fr;padding:58px 0 35px}.hero-art{min-height:230px}.camera{font-size:65px}.services,.projects{grid-template-columns:1fr}section{padding:48px 0}.nav{min-height:66px}.hero h1{font-size:48px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#home"><span class="mark">H</span><span>HASEEB<small>Graphic & Editing Studio</small></span></a>
+<nav class="links"><a href="#home">Home</a><a href="#graphic">Graphic Design</a><a href="#video">Video Editing</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<a class="btn outline" href="#contact">Let's Talk</a>
+</div></header>
+<main>
+<div class="wrap hero" id="home">
+<div><div class="eyebrow">Design • Editing • Visual Storytelling</div><h1>Haseeb<br><span>Graphic & Editing Studio</span></h1><p>Turning ideas into visual experiences. Creative graphic design and video editing for brands, businesses, events and individuals.</p><div class="actions"><a class="btn" href="#work">Explore My Work →</a><a class="btn outline" href="#contact">Get In Touch</a></div></div>
+<div class="hero-art" aria-label="Creative studio visual"><div class="camera">✦</div></div>
+</div>
+<section id="work"><div class="wrap"><div class="section-head"><div class="eyebrow">What I create</div><h2>Creative Services</h2><p>Two dedicated spaces for my creative work.</p><div class="goldline"></div></div>
+<div class="services">
+<article class="service" id="graphic"><div class="service-visual">✒</div><div class="service-body"><h3>01. Graphic Design</h3><p>Posters, banners, cards, branding, presentations, magazines and digital designs.</p><a class="gold" href="#contact">Discuss a design project →</a></div></article>
+<article class="service" id="video"><div class="service-visual">▶</div><div class="service-body"><h3>02. Video Editing</h3><p>Cinematic videos, event highlights, promotional content, documentaries and motion graphics.</p><a class="gold" href="#contact">Discuss a video project →</a></div></article>
+</div></div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Selected work</div><h2>Portfolio Projects</h2><p>New projects will be added here as the portfolio grows.</p><div class="goldline"></div></div>
+<div class="projects" id="projects"><div class="empty-note">Your first graphic design and video editing projects will appear here. Project gallery and admin publishing will be connected in the next development phase.</div></div></div></section>
+<section id="about"><div class="wrap"><div class="section-head"><div class="eyebrow">A little introduction</div><h2>About the Studio</h2></div><div class="about-card"><h3 class="gold">Creative thinking. Professional execution.</h3><p>Haseeb Graphic & Editing Studio brings graphic design and video editing together under one creative identity. The goal is simple: present every project with clarity, quality and attention to detail.</p></div></div></section>
+<section class="contact" id="contact"><div class="wrap"><div class="eyebrow">Have a project in mind?</div><h2>Let's Work Together</h2><p>Contact details will be added here when the studio's business contact information is ready.</p><a class="btn" href="mailto:hello@example.com">Email Contact Placeholder</a><p style="font-size:12px">Replace this placeholder email before publishing.</p></div></section>
+</main>
+<footer><div class="wrap">© <span id="year"></span> Haseeb Graphic & Editing Studio. All rights reserved.</div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
